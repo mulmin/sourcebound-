@@ -7,8 +7,8 @@ primary_region = 'nrt'          # 도쿄 (한국에서 가장 가까움)
 
 [env]
   # 리랭커는 CPU에서 비싼 단계(응답의 절반 이상) — 후보 수가 곧 리랭킹 시간이다.
-  # TOP_K=4가 하한(최종 근거 4개)이라 4로 낮춰 리랭킹 쌍을 20% 줄인다.
-  MPA_CANDIDATE_POOL = '4'
+  # TOP_K=4와 같게 두면 리랭커가 새 근거를 끌어올리지 못해 8로 둔다(리랭킹 쌍은 4일 때의 2배).
+  MPA_CANDIDATE_POOL = '8'
 
 [http_service]
   internal_port = 7860
